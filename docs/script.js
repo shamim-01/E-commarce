@@ -9,7 +9,7 @@ const products = [
     rating: 4.5,
     reviews: 128,
     badge: 'Best Seller',
-    img: './images/Casual-T-Shirt.jpg',
+    img: './images/shirt.png',
   },
   {
     id: 2,
