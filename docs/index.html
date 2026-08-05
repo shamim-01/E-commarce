@@ -4,13 +4,22 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>StyleShop | E-commerce</title>
+  <title>StyleShop | Modern Fashion E-commerce</title>
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Unbounded:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400;1,9..144,500;1,9..144,600&display=swap"
+    rel="stylesheet">
 </head>
 
 <body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    <p><i class="fas fa-truck"></i> Free shipping on orders over $75 &nbsp;&bull;&nbsp; New arrivals dropping weekly</p>
+  </div>
+
   <!-- Header/Navigation -->
   <header class="header">
     <div class="container">
@@ -21,6 +30,7 @@
       <nav class="navbar">
         <ul class="nav-list">
           <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="#categories" class="nav-link">Categories</a></li>
           <li class="nav-item"><a href="#products" class="nav-link">Products</a></li>
           <li class="nav-item"><a href="#deals" class="nav-link">Deals</a></li>
           <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
@@ -62,9 +72,7 @@
         <i class="fas fa-times"></i>
       </button>
     </div>
-    <div class="cart-items">
-
-    </div>
+    <div class="cart-items"></div>
     <div class="cart-footer">
       <div class="cart-total">
         <span>Total:</span>
@@ -73,19 +81,86 @@
       <button class="checkout-btn">Checkout</button>
     </div>
   </div>
+  <div class="overlay" id="overlay"></div>
 
   <!-- Hero Section -->
   <section class="hero" id="home">
     <div class="container">
       <div class="hero-content">
-        <h1 class="hero-title animate-text">Summer Collection 2026</h1>
-        <p class="hero-subtitle">Experience premium quality, modern styles, and timeless elegance crafted for every
-          occasion.
-          Shop confidently with curated collections that blend comfort, creativity, and contemporary fashion..</p>
-        <a href="#products" class="btn btn-primary">Shop Now</a>
+        <span class="hero-eyebrow">Summer 2026 Edit</span>
+        <h1 class="hero-title animate-text">Wear the season<br>on <em>your terms</em></h1>
+        <p class="hero-subtitle">Premium quality, modern silhouettes, and timeless pieces built for every occasion.
+          Shop curated collections that blend comfort, craft, and contemporary style.</p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">Shop Now</a>
+          <a href="#categories" class="btn btn-ghost-light">Browse Categories</a>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-meta-item"><span>10,000+</span>Happy customers</div>
+          <div class="hero-meta-item"><span>4.8/5</span>Average rating</div>
+          <div class="hero-meta-item"><span>50+</span>Trusted brands</div>
+        </div>
       </div>
       <div class="hero-image">
-        <img src="images/hero.jpg" alt="Fashion Model">
+        <img src="images/hero3.png" alt="Luxury Chair">
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust / Feature Bar -->
+  <section class="trust-bar">
+    <div class="container trust-grid">
+      <div class="trust-item">
+        <i class="fas fa-truck-fast"></i>
+        <div><strong>Free shipping</strong><span>On orders over $75</span></div>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-rotate-left"></i>
+        <div><strong>Easy returns</strong><span>30-day return window</span></div>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-lock"></i>
+        <div><strong>Secure payment</strong><span>100% protected checkout</span></div>
+      </div>
+      <div class="trust-item">
+        <i class="fas fa-headset"></i>
+        <div><strong>24/7 support</strong><span>Real people, real fast</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by Category -->
+  <section class="categories" id="categories">
+    <div class="container">
+      <span class="section-tag">Shop by</span>
+      <h2 class="section-title">Categories</h2>
+      <p class="section-subtitle">Find exactly what you're looking for</p>
+
+      <div class="categories-grid">
+        <a href="#products" class="category-card" data-filter="men">
+          <img src="./images/man.png" alt="Men's fashion">
+          <div class="category-label">
+            <h3>Men</h3><span>128 items</span>
+          </div>
+        </a>
+        <a href="#products" class="category-card" data-filter="women">
+          <img src="./images/women.jpg" alt="Women's fashion">
+          <div class="category-label">
+            <h3>Women</h3><span>214 items</span>
+          </div>
+        </a>
+        <a href="#products" class="category-card" data-filter="accessories">
+          <img src="./images/accessories.png" alt="Accessories">
+          <div class="category-label">
+            <h3>Accessories</h3><span>76 items</span>
+          </div>
+        </a>
+        <a href="#products" class="category-card" data-filter="footwear">
+          <img src="./images/Sneakrs1.jpg" alt="Footwear">
+          <div class="category-label">
+            <h3>Footwear</h3><span>93 items</span>
+          </div>
+        </a>
       </div>
     </div>
   </section>
@@ -93,6 +168,7 @@
   <!-- Featured Products -->
   <section class="featured-products" id="products">
     <div class="container">
+      <span class="section-tag">Handpicked</span>
       <h2 class="section-title">Featured Products</h2>
       <p class="section-subtitle">Check out our most popular items this season</p>
 
@@ -101,23 +177,39 @@
         <button class="filter-btn" data-filter="men">Men</button>
         <button class="filter-btn" data-filter="women">Women</button>
         <button class="filter-btn" data-filter="accessories">Accessories</button>
+        <button class="filter-btn" data-filter="footwear">Footwear</button>
       </div>
 
-      <div class="products-grid">
+      <div class="products-grid" id="products-grid"></div>
+    </div>
+  </section>
+
+  <!-- New Arrivals -->
+  <section class="new-arrivals">
+    <div class="container">
+      <div class="section-header-row">
+        <div>
+          <span class="section-tag">Just landed</span>
+          <h2 class="section-title">New Arrivals</h2>
+        </div>
+        <a href="#products" class="link-arrow">View all <i class="fas fa-arrow-right"></i></a>
       </div>
+
+      <div class="products-grid" id="new-arrivals-grid"></div>
     </div>
   </section>
 
   <!-- Deals Section -->
   <section class="deals" id="deals">
     <div class="container">
+      <span class="section-tag">Limited time</span>
       <h2 class="section-title">Today's Deals</h2>
-      <p class="section-subtitle">Limited time offers - Don't miss out!</p>
+      <p class="section-subtitle">Don't miss out on these exclusive offers</p>
 
       <div class="deals-container">
         <div class="deal-card">
           <div class="deal-image">
-            <img src="images/Sneakrs1.jpg" alt="Sneakers">
+            <img src="./images/Sneakrs1.jpg" alt="Sneakers">
             <div class="deal-badge">40% OFF</div>
           </div>
           <div class="deal-content">
@@ -143,13 +235,46 @@
                 </div>
               </div>
             </div>
+            <a href="#" class="btn btn-primary">Grab the Deal</a>
           </div>
         </div>
 
         <div class="deal-info">
           <h3>Flash Sale!</h3>
-          <p>Hurry up! This exclusive offer ends soon. Get your favorite products at unbelievable prices.</p>
+          <p>Hurry up! This exclusive offer ends soon. Get your favorite products at unbelievable prices before they're
+            gone.</p>
           <a href="#" class="btn btn-secondary">View All Deals</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="why-us">
+    <div class="container">
+      <span class="section-tag">Why StyleShop</span>
+      <h2 class="section-title">Built around you</h2>
+
+      <div class="why-us-grid">
+        <div class="why-us-card">
+          <i class="fas fa-recycle"></i>
+          <h3>Responsibly made</h3>
+          <p>Every collection is sourced from partners committed to fair labor and lower-impact materials.</p>
+        </div>
+        <div class="why-us-card">
+          <i class="fas fa-ruler-combined"></i>
+          <h3>True to size</h3>
+          <p>Detailed size guides and real customer photos so what you order is what arrives.</p>
+        </div>
+        <div class="why-us-card">
+          <i class="fas fa-medal"></i>
+          <h3>Quality checked</h3>
+          <p>Every piece passes a manual quality review before it ships to your door.</p>
+        </div>
+        <div class="why-us-card">
+          <i class="fas fa-hand-holding-heart"></i>
+          <h3>Loyalty rewards</h3>
+          <p>Earn points on every order and unlock early access to new drops.</p>
         </div>
       </div>
     </div>
@@ -159,9 +284,10 @@
   <section class="about" id="about">
     <div class="container">
       <div class="about-image">
-        <img src="images/store.jpg" alt="Store Interior">
+        <img src="./images/shop.png" alt="Store Interior">
       </div>
       <div class="about-content">
+        <span class="section-tag">Our story</span>
         <h2 class="section-title">About StyleShop</h2>
         <p>We are a premium fashion retailer offering the latest trends in clothing, accessories, and footwear. Our
           mission is to provide high-quality products with exceptional customer service.</p>
@@ -181,7 +307,65 @@
             <p>Brands</p>
           </div>
         </div>
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
       </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="testimonials">
+    <div class="container">
+      <span class="section-tag">Reviews</span>
+      <h2 class="section-title">What customers say</h2>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"The quality is well above what I expected for the price. My order arrived early and fit perfectly."</p>
+          <div class="testimonial-customer">
+            <img src="https://placehold.co/60x60/c4622d/ffffff?text=AN" alt="Customer">
+            <div>
+              <h4>Anika Rahman</h4><span>Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Customer support helped me exchange a size within minutes. This is how online shopping should feel."</p>
+          <div class="testimonial-customer">
+            <img src="https://placehold.co/60x60/2f4b3c/ffffff?text=TK" alt="Customer">
+            <div>
+              <h4>Tanvir Khan</h4><span>Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+              class="fas fa-star"></i><i class="fas fa-star-half-stroke"></i></div>
+          <p>"Great range of accessories and the packaging alone felt premium. Will definitely order again."</p>
+          <div class="testimonial-customer">
+            <img src="https://placehold.co/60x60/1b1b1f/ffffff?text=RS" alt="Customer">
+            <div>
+              <h4>Rahima Sultana</h4><span>Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container newsletter-inner">
+      <i class="fas fa-envelope-open-text"></i>
+      <h2>Join the StyleShop list</h2>
+      <p>Get early access to drops, member-only discounts, and style edits in your inbox.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
     </div>
   </section>
 
@@ -190,18 +374,18 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
-          <h3>Style <span style="color:aqua">Shop</span></h3>
+          <h3>Style<span>Shop</span></h3>
           <p>Your one-stop shop for the latest fashion trends and accessories. Quality and style guaranteed.</p>
           <div class="social-icons">
-            <a href="#"><i class="fab fa-facebook"></i></a>
-            <a href="#"><i class="fab fa-twitter"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-            <a href="#"><i class="fab fa-linkedin"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
           </div>
         </div>
 
         <div class="footer-col">
-          <h4>Quick <span style="color:aqua">Links</span></h4>
+          <h4>Quick Links</h4>
           <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#products">Products</a></li>
@@ -211,20 +395,20 @@
         </div>
 
         <div class="footer-col">
-          <h4>Customer <span style="color:rgb(8, 200, 200)">Service</span></h4>
+          <h4>Customer Service</h4>
           <ul>
             <li><a href="#">Contact Us</a></li>
             <li><a href="#">FAQ</a></li>
             <li><a href="#">Shipping Policy</a></li>
-            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Returns &amp; Exchanges</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
-          <h4>Contact <span style="color:aqua">Info</span></h4>
-          <ul>
+          <h4>Contact Info</h4>
+          <ul class="footer-contact">
             <li><i class="fas fa-map-marker-alt"></i> 123 Dhaka, Bangladesh</li>
-            <li><i class="fas fa-phone"></i>01580-856004</li>
+            <li><i class="fas fa-phone"></i> 01580-856004</li>
             <li><i class="fas fa-envelope"></i> shamimalam5067@gmail.com</li>
           </ul>
         </div>
@@ -232,15 +416,20 @@
 
       <div class="footer-bottom">
         <p>&copy; 2026 Shamim Alam. All rights reserved.</p>
+        <div class="payment-icons">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-cc-amex"></i>
+        </div>
       </div>
     </div>
   </footer>
 
   <!-- Back to Top Button -->
-  <button class="back-to-top">
+  <button class="back-to-top" aria-label="Back to top">
     <i class="fas fa-chevron-up"></i>
   </button>
-
 
   <script src="script.js"></script>
 </body>
