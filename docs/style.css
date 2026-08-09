@@ -103,7 +103,7 @@ input:focus-visible {
   outline-offset: 3px;
 }
 
-/* Buttons ---------------------------------------------------------------*/
+/* Buttons */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -166,7 +166,7 @@ input:focus-visible {
   transform: translateY(-2px);
 }
 
-/* Section shell -----------------------------------------------------------*/
+/* Section shell */
 .section-tag {
   display: flex;
   align-items: center;
@@ -240,7 +240,7 @@ input:focus-visible {
   color: var(--rust);
 }
 
-/* Announcement bar --------------------------------------------------------*/
+/* Announcement bar */
 .announcement-bar {
   background: var(--ink);
   color: var(--sand);
@@ -255,7 +255,7 @@ input:focus-visible {
   margin-right: 4px;
 }
 
-/* Header ------------------------------------------------------------------*/
+/* Header */
 .header {
   background: rgba(255, 255, 255, 0.97);
   backdrop-filter: blur(10px);
@@ -421,7 +421,7 @@ input:focus-visible {
   background: var(--rust);
 }
 
-/* Cart Sidebar --------------------------------------------------------------*/
+/* Cart Sidebar */
 .overlay {
   position: fixed;
   inset: 0;
@@ -630,9 +630,7 @@ input:focus-visible {
   font-weight: 500;
 }
 
-/* ======================================
-   HERO IMAGE
-====================================== */
+/* Hero image */
 
 .hero-image {
   position: relative;
@@ -714,7 +712,7 @@ input:focus-visible {
   }
 }
 
-/* Trust bar -------------------------------------------------------------*/
+/* Trust bar */
 .trust-bar {
   background: var(--ink);
   padding: 34px 0;
@@ -765,7 +763,7 @@ input:focus-visible {
   color: #a8a496;
 }
 
-/* Categories --------------------------------------------------------------*/
+/* Categories */
 .categories {
   padding: 90px 0 70px;
   text-align: center;
@@ -879,7 +877,7 @@ input:focus-visible {
   opacity: 0.9;
 }
 
-/* Products ------------------------------------------------------------------*/
+/* Products */
 .featured-products,
 .new-arrivals {
   padding: 90px 0;
@@ -1054,7 +1052,7 @@ input:focus-visible {
   box-shadow: var(--shadow-sm);
 }
 
-/* Deals -----------------------------------------------------------------*/
+/* Deals */
 .deals {
   padding: 90px 0;
   background: var(--ink);
@@ -1319,7 +1317,7 @@ input:focus-visible {
   max-width: 420px;
 }
 
-/* Why us ------------------------------------------------------------------*/
+/* Why us */
 .why-us {
   padding: 90px 0;
   text-align: center;
@@ -1517,7 +1515,7 @@ input:focus-visible {
   color: var(--muted);
 }
 
-/* Newsletter -------------------------------------------------------------*/
+/* Newsletter */
 .newsletter {
   background: var(--forest-dark);
   padding: 90px 0;
@@ -1731,7 +1729,7 @@ input:focus-visible {
   color: #a8a496;
 }
 
-/* Back to top ---------------------------------------------------------------*/
+/* Back to top */
 .back-to-top {
   position: fixed;
   bottom: 28px;
@@ -1780,7 +1778,7 @@ input:focus-visible {
   transform: translateY(0);
 }
 
-/* Wishlist button ---------------------------------------------------------*/
+/* Wishlist button */
 .wishlist-btn {
   position: absolute;
   top: 14px;
@@ -1847,7 +1845,7 @@ input:focus-visible {
   background: var(--rust);
 }
 
-/* Quick view modal ----------------------------------------------------------*/
+/* Quick view modal */
 .quickview-overlay {
   position: fixed;
   inset: 0;
@@ -1984,7 +1982,7 @@ input:focus-visible {
   border-color: var(--ink);
 }
 
-/* Cart item (with qty controls + remove) --------------------------------*/
+/* Cart item (with qty controls + remove) */
 .cart-item {
   display: flex;
   justify-content: space-between;
@@ -2089,7 +2087,7 @@ input:focus-visible {
   }
 }
 
-/* Responsive -----------------------------------------------------------------*/
+/* Responsive */
 @media (max-width: 992px) {
   .hero .container,
   .about .container,
