@@ -1,4 +1,4 @@
-```javascript
+
 // product gula ekhane rakhlam
 const products = [
   {
@@ -1138,4 +1138,3 @@ if (backToTop) {
 
   });
 }
-```
