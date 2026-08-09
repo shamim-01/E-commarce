@@ -93,7 +93,7 @@ const newArrivals = [
     rating: 4.6,
     reviews: 12,
     badge: 'New',
-    img: './images/Shirt.png'
+    img: './images/shirt.png'
   },
   {
     id: 10,
